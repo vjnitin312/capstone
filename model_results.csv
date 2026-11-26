@@ -1,0 +1,6 @@
+Model,Building+Floor accuracy,Building accuracy,Macro F1,Train time (s),Predict time (ms/sample),Cores used,Settings
+SVM,0.918991899,0.99729973,0.903746288,9.042039795,1.122504926,1,"RBF, C=10, gamma='scale'"
+Random Forest,0.908190819,1,0.891261857,2.931047894,0.206664703,16,"200 trees, n_jobs=-1"
+CNN,0.908190819,0.99369937,0.888838547,62.04289927,0.650246789,16,"Conv1D 32-64, Dense 128, Adam, 6 epochs"
+KNN,0.897389739,0.99549955,0.879707461,0.065586373,0.347450824,16,"k=1, Euclidean"
+Decision Tree,0.760576058,0.98109811,0.738988255,1.013457429,0.00177969,1,default depth
